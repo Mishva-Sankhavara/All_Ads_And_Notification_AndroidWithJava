@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">AdmobApp</string>
+    <string name="channel_id">Channel</string>
+    <string name="channel_name">ChannelName</string>
+</resources>
